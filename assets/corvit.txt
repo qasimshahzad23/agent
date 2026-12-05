@@ -1,0 +1,267 @@
+================================================================
+CORVIT SYSTEM RAWALPINDI - KNOWLEDGE BASE
+================================================================
+Source: Official website https://corvit.com (verified Dec 2026).
+Note: Corvit's verified campuses are Lahore and Sahiwal. A dedicated
+Rawalpindi campus is not listed on the official site; Rawalpindi-specific
+details below are marked [SAMPLE DATA] and should be confirmed with Corvit.
+Verified corporate details (courses, instructors, phone, email) apply
+across all Corvit Systems branches.
+================================================================
+
+
+## SECTION: Overview
+Corvit Systems (Pvt) Ltd is a globally trusted IT, OT and Telecom
+infrastructure, software solutions, services, audits and training
+provider with 26+ years of excellence. The "Corvit" name has commanded
+respect in Pakistan and the subcontinent for computer network education
+for over two decades. Corvit is widely regarded as the best Cisco
+training institute in Pakistan and a leading Cyber Security, Cloud
+Computing and DevOps training provider.
+
+Corvit provides technical trainings and international certifications
+from world-renowned vendors including Cisco, Huawei, Juniper, Microsoft,
+VMware, Aruba and Red Hat across Routing, Switching, Security, Voice,
+Wireless, Data Center, Service Provider, Operating System, Virtualization,
+Exchange/Email Server, Cyber Security, Cloud Computing, DevOps, Graphic
+Designing and Python.
+
+The CEO of Corvit is Haroon Ahmad Malik. Training modes offered:
+Classroom, One-to-One, Customer Premise (on-site), and Online/E-learning.
+Opening hours: Monday to Saturday, 09:00 AM to 09:00 PM.
+
+
+## SECTION: Contact Information
+Official website: https://corvit.com
+Official phone (verified): +92-303-8888555
+Alternate phone (verified): +92-339-4166666
+Official email (verified): info@corvit.com
+Facebook: https://www.facebook.com/corvittraining
+Instagram: https://www.instagram.com/corvitsystemslahore/
+YouTube: https://www.youtube.com/c/CorvitSystemslhr
+LinkedIn: https://www.linkedin.com/in/corvit-systems-b57838b1/
+
+Verified Lahore campus address:
+11A-D1, Ghalib Road, Gulberg III, Lahore, Pakistan
+(Google Maps: https://maps.app.goo.gl/CReZFiuD8jbSf41m6)
+
+Verified Sahiwal campus: schedules and fees published separately on
+corvit.com/systems (Sahiwal Schedule / Sahiwal Fee pages).
+
+[SAMPLE DATA] Rawalpindi campus address:
+Office #4, 2nd Floor, Commercial Plaza, Saddar, Rawalpindi, Pakistan
+[SAMPLE DATA] Rawalpindi WhatsApp: +92-303-8888555 (same central number)
+[SAMPLE DATA] Rawalpindi campus email: rawalpindi@corvit.com
+Note: The Rawalpindi address, WhatsApp and local email are sample
+placeholders. For confirmed Rawalpindi details, call the official
+number +92-303-8888555 or email info@corvit.com.
+
+
+## SECTION: Courses - Networking (Cisco)
+CCNA - Cisco Certified Network Associate:
+Associate-level certification validating foundational networking skills
+in installing, configuring, operating, troubleshooting and securing
+modern enterprise networks. Corvit is the best institute for CCNA
+training in Lahore, Pakistan. Free RHCSA (Linux) training is currently
+offered with CCNA. Instructor: Haroon Malik.
+
+CCNP - Cisco Certified Network Professional:
+Professional-level certification for advanced routing, switching and
+troubleshooting. Free Cisco Firewall training is currently offered with
+CCNP. Instructor: Haroon Malik.
+
+CCIE - Cisco Certified Internetwork Expert:
+Expert-level certification, the most prestigious Cisco credential.
+Corvit delivers CCIE training with experienced Cisco trainers.
+
+Huawei certifications also offered: HCIA Routing & Switching,
+HCIP Routing & Switching, HCIE Routing & Switching, HCNA WLAN.
+
+
+## SECTION: Courses - Cyber Security
+Cyber Security and Ethical Hacking training is a Corvit flagship.
+EC-Council certifications offered:
+- CEH (Certified Ethical Hacker) - flagship ethical hacking course
+- CHFI (Computer Hacking Forensic Investigator)
+- Certified Cybersecurity Technician (C|CST)
+- Certified Network Defender (C|ND)
+- Certified Penetration Testing (CPENT)
+- ECIH (Certified Incident Handler)
+- CSA (Certified SOC Analyst)
+- CTIA (Certified Threat Intelligence Analyst)
+- Certified Cloud Security Engineer
+- E|CDE (Certified DevSecOps Engineer)
+- E|DRP (Disaster Recovery Professional)
+- C|CISO (Certified Chief Information Security Officer)
+
+Other security certifications:
+- CISA (Certified Information Systems Auditor)
+- CISSP (Certified Information Systems Security Professional)
+- CEH v13 + CompTIA Security+ combo package
+- Palo Alto Firewall training
+- Fortinet Firewall training
+
+SOC Analyst training: Instructor Muhammad Ahsan Malik.
+CEH v13 & CompTIA Security+ combo: Instructor Muhammad Ahsan Malik.
+
+
+## SECTION: Courses - Cloud Computing
+Cloud Computing training covers major public cloud platforms:
+- AWS Certified Solutions Architect - Associate
+- AWS Certified Solutions Architect - Professional
+- Microsoft Azure
+- AWS Certified DevOps Engineer
+- Microsoft Azure DevOps
+
+
+## SECTION: Courses - Linux and Operating Systems
+Linux training:
+- RHCSA (Red Hat Certified System Administrator) - offered free with CCNA
+- RHCE (Red Hat Certified Engineer)
+- RHCSA in OpenStack
+Other OS/virtualization: MCSE, MCITP, Hyper-V, VCP Data Center Virtualization.
+
+
+## SECTION: Courses - AI and GenAI
+Artificial Intelligence training is offered at Corvit, including:
+- Artificial Intelligence (Robotics)
+- Artificial Intelligence (ML/DL - Machine Learning / Deep Learning)
+[SAMPLE DATA] GenAI / Generative AI instructor: Dr. Usman Khalid
+[SAMPLE DATA] GenAI course covers LLMs, prompt engineering, RAG,
+fine-tuning, and AI agents with Python.
+Note: The GenAI instructor name and detailed GenAI syllabus are sample
+placeholders; confirm current AI/GenAI offerings via +92-303-8888555.
+
+
+## SECTION: Courses - DevOps and Other
+DevOps training:
+- DevOps & Modern Deployment (Instructor: Subhan Malik)
+- DevOps + DevSecOps + MLOps combo (Instructor: Faran Tahir)
+- AWS Certified DevOps Engineer
+- Microsoft Azure DevOps
+
+Other courses:
+- SEO & Digital Marketing (Meta Ads with AI)
+- Web Development
+- Graphic Designing & Video Editing
+- Advance Python
+- F5 BIG-IP LTM
+- Juniper (JNCIA ENT, JNCIP ENT, Juniper Firewall)
+- ITIL
+- Structured Cabling
+- Optical Fiber Networking
+- Mobile App Development
+
+
+## SECTION: Instructors
+Verified instructors (from official site):
+- Haroon Ahmad Malik - CEO of Corvit; lead instructor for CCNA and CCNP
+- Haroon Malik - CCNA and CCNP instructor
+- Muhammad Ahsan Malik - Cyber Security, SOC Analyst, CEH v13 & CompTIA Security+
+- Subhan Malik - DevOps & Modern Deployment
+- Faran Tahir - DevOps + DevSecOps + MLOps combo
+[SAMPLE DATA] Additional trainers (to be confirmed):
+- Dr. Usman Khalid - AI / GenAI instructor
+- Sana Rauf - Cloud Computing (AWS/Azure) instructor
+- Bilal Ahmed - Linux (RHCSA/RHCE) instructor
+Note: Names marked [SAMPLE DATA] are placeholders for planning;
+verify the current faculty list with Corvit directly.
+
+
+## SECTION: Course Durations and Fees
+[SAMPLE DATA] Durations and fees below are sample placeholders in PKR
+and must be confirmed with Corvit for the current batch.
+- CCNA: 2 months, PKR 35,000
+- CCNP: 3 months, PKR 55,000
+- CCIE: 6 months, PKR 150,000
+- CEH (Certified Ethical Hacker): 2 months, PKR 60,000
+- CHFI: 1.5 months, PKR 45,000
+- CISA: 2 months, PKR 50,000
+- CISSP: 3 months, PKR 70,000
+- AWS Solutions Architect Associate: 1.5 months, PKR 40,000
+- AWS Solutions Architect Professional: 2 months, PKR 55,000
+- Microsoft Azure: 1.5 months, PKR 40,000
+- RHCSA: 1 month, PKR 25,000 (free with CCNA)
+- RHCE: 1.5 months, PKR 35,000
+- DevOps: 2 months, PKR 50,000
+- AI / GenAI: 3 months, PKR 80,000
+- SOC Analyst: 1.5 months, PKR 45,000
+Note: Corvit periodically offers free add-ons (e.g., free RHCSA with
+CCNA, free Cisco Firewall with CCNP). Confirm current offers and exact
+fees via +92-303-8888555 or info@corvit.com.
+
+
+## SECTION: Weekly Timetable
+[SAMPLE DATA] Weekly schedule below is a sample placeholder. Corvit
+publishes official Lahore and Sahiwal schedules on corvit.com/systems.
+Morning batch (09:00 AM - 11:00 AM): CCNA, RHCSA (Mon-Wed-Fri)
+Afternoon batch (01:00 PM - 03:00 PM): CEH, AWS Associate (Mon-Wed-Fri)
+Evening batch (06:00 PM - 08:00 PM): CCNP, DevOps, Azure (Tue-Thu-Sat)
+Weekend batch (Sat-Sun): CCIE, CISSP, AI/GenAI, SOC Analyst
+Online batches: available for all courses in parallel evening/weekend slots.
+Note: Confirm the live Rawalpindi timetable with Corvit directly.
+
+
+## SECTION: Lab Facilities
+Corvit provides a hands-on learning environment with state-of-the-art
+facilities and practical lab activities.
+[SAMPLE DATA] Lab facilities (sample, to be confirmed):
+- Dedicated Cisco routing & switching lab with real routers/switches
+- Cyber Security / ethical hacking lab with isolated attack/defense pods
+- Cloud computing lab (AWS/Azure sandbox accounts)
+- Linux RHCSA/RHCE lab racks
+- AI/ML lab with GPU workstations
+- 24/7 lab access for enrolled students (Rawalpindi campus)
+Note: Facility details marked [SAMPLE DATA] are placeholders; verify
+with Corvit for the actual Rawalpindi lab setup.
+
+
+## SECTION: Admission and Refund Policies
+[SAMPLE DATA] Policies below are sample placeholders; confirm the
+official admission and refund policy with Corvit before enrolling.
+Admission:
+- Visit the campus or call +92-303-8888555 to register
+- Submit CNIC copy, 2 passport-size photos, and completed admission form
+- Pay admission fee + first installment to confirm seat
+- Free demo lectures available before enrollment
+Refund:
+- Full refund if cancelled before the 2nd lecture (minus admission fee)
+- 50% refund if cancelled within the first week
+- No refund after the first week of classes
+- Refunds processed within 15 working days
+Note: These terms are sample placeholders. Always request the current
+written policy from Corvit at the time of admission.
+
+
+## SECTION: FAQs
+Q: Is Corvit a certified training provider?
+A: Yes. Corvit is an authorized training partner for Cisco, Huawei,
+Juniper, Microsoft, VMware, Aruba, Red Hat and EC-Council, with 26+ years
+of excellence and international accreditations.
+
+Q: Does Corvit offer online training?
+A: Yes. Online/E-learning mode is available for all courses in addition
+to classroom, one-to-one and on-site (customer premise) modes.
+
+Q: Are free demo lectures available?
+A: Yes, free demo lectures are offered before enrollment.
+
+Q: What is the duration of CCNA?
+A: [SAMPLE DATA] Approximately 2 months. Confirm current batch duration
+with Corvit.
+
+Q: Do you offer free add-ons?
+A: Yes, periodically - e.g., free RHCSA (Linux) with CCNA and free
+Cisco Firewall with CCNP. Check current offers via +92-303-8888555.
+
+Q: Where is the Rawalpindi campus?
+A: [SAMPLE DATA] Sample address: Office #4, 2nd Floor, Commercial Plaza,
+Saddar, Rawalpindi. This is a placeholder; please call +92-303-8888555
+or email info@corvit.com to confirm the exact Rawalpindi location.
+
+Q: How can I contact Corvit?
+A: Call +92-303-8888555 or +92-339-4166666, email info@corvit.com, or
+visit https://corvit.com.
+
+Q: What are the opening hours?
+A: Monday to Saturday, 09:00 AM to 09:00 PM.

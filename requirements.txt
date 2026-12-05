@@ -1,0 +1,9 @@
+python-dotenv
+google-genai
+groq
+langchain
+langchain-groq
+langchain-google-genai
+langchain-community
+duckduckgo-search
+ddgs
